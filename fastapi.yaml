@@ -1,0 +1,10 @@
+version: '3.9'
+services:
+  todo1:
+    build: ./FastAPI Project 1
+    ports:
+      - "1010:6969"
+  todo2:
+    build: ./FastAPI Project 2
+    ports:
+      - "6969:6969"
